@@ -1,5 +1,7 @@
 # Como saber se o rato ficou bom?
 
+Veja [exemplos de gráficos e como analisar os resultados](https://github.com/junioreif/ratos-em-evolucao/wiki/Exemplos-de-graficos), com dados reais comentados.
+
 Separe três perguntas: **ele encontra o queijo?**, **faz isso com consistência?** e **usa poucas ações?** A pontuação sozinha não responde às três.
 
 ## Pontuação atual

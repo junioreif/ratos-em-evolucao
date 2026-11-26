@@ -1,0 +1,975 @@
+{
+  "description": "Dados reais de uma execução no U curto, anterior ao padrão U longo. Seleção didática; não representa repetição estatística entre execuções.",
+  "configuration": {
+    "population_size": 100,
+    "generations": 30,
+    "trials_per_map": 3,
+    "seed": 42,
+    "policy": {
+      "action_selection": "probabilistic",
+      "temperature": 1.0
+    },
+    "fitness": {
+      "cheese": 100.0,
+      "exploration_max": 20.0,
+      "efficiency_max": 10.0
+    },
+    "mastery_check": {
+      "enabled": true,
+      "trials_per_map": 10,
+      "required_streak": 3,
+      "seed": 1000000
+    }
+  },
+  "map": [
+    "#####",
+    "#R#Q#",
+    "#.#.#",
+    "#...#",
+    "#####"
+  ],
+  "history": [
+    {
+      "generation": 1,
+      "best": 15.238095238095239,
+      "mean": 4.9714285714285715,
+      "champion_id": 23,
+      "champion_success_rate": 0,
+      "population_success_rate": 0,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.0,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 2,
+      "best": 15.238095238095239,
+      "mean": 7.809523809523809,
+      "champion_id": 23,
+      "champion_success_rate": 0,
+      "population_success_rate": 0,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.0,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 3,
+      "best": 15.238095238095239,
+      "mean": 7.40952380952381,
+      "champion_id": 152,
+      "champion_success_rate": 0,
+      "population_success_rate": 0,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.6,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 4,
+      "best": 46.42857142857143,
+      "mean": 7.169047619047619,
+      "champion_id": 310,
+      "champion_success_rate": 0.3333333333333333,
+      "population_success_rate": 0.0033333333333333335,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.2,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 5,
+      "best": 46.42857142857143,
+      "mean": 7.607142857142858,
+      "champion_id": 310,
+      "champion_success_rate": 0.3333333333333333,
+      "population_success_rate": 0.0033333333333333335,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.3,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 6,
+      "best": 46.42857142857143,
+      "mean": 7.330952380952381,
+      "champion_id": 310,
+      "champion_success_rate": 0.3333333333333333,
+      "population_success_rate": 0.0033333333333333335,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.0,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 7,
+      "best": 46.42857142857143,
+      "mean": 7.359523809523809,
+      "champion_id": 310,
+      "champion_success_rate": 0.3333333333333333,
+      "population_success_rate": 0.0033333333333333335,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.0,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 8,
+      "best": 49.64285714285714,
+      "mean": 8.313095238095238,
+      "champion_id": 727,
+      "champion_success_rate": 0.3333333333333333,
+      "population_success_rate": 0.006666666666666667,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.3,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 9,
+      "best": 49.64285714285714,
+      "mean": 7.275,
+      "champion_id": 727,
+      "champion_success_rate": 0.3333333333333333,
+      "population_success_rate": 0.006666666666666667,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.3,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 10,
+      "best": 49.64285714285714,
+      "mean": 7.503571428571428,
+      "champion_id": 727,
+      "champion_success_rate": 0.3333333333333333,
+      "population_success_rate": 0.006666666666666667,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.4,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 11,
+      "best": 121.9047619047619,
+      "mean": 9.040476190476191,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.02,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.2,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 12,
+      "best": 121.9047619047619,
+      "mean": 8.153571428571428,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.013333333333333334,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.4,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 13,
+      "best": 121.9047619047619,
+      "mean": 9.64047619047619,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.016666666666666666,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.5,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 14,
+      "best": 121.9047619047619,
+      "mean": 9.048809523809524,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.013333333333333334,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.4,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 15,
+      "best": 121.9047619047619,
+      "mean": 8.915476190476191,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.013333333333333334,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.5,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 16,
+      "best": 121.9047619047619,
+      "mean": 9.382142857142856,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.013333333333333334,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.6,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 17,
+      "best": 121.9047619047619,
+      "mean": 8.991666666666667,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.013333333333333334,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.2,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 18,
+      "best": 121.9047619047619,
+      "mean": 9.182142857142857,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.013333333333333334,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.6,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 19,
+      "best": 121.9047619047619,
+      "mean": 9.458333333333334,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.013333333333333334,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.2,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 20,
+      "best": 121.9047619047619,
+      "mean": 9.892857142857142,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.016666666666666666,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.3,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 21,
+      "best": 121.9047619047619,
+      "mean": 9.639285714285714,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.013333333333333334,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.6,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 22,
+      "best": 121.9047619047619,
+      "mean": 9.153571428571428,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.013333333333333334,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.2,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 23,
+      "best": 121.9047619047619,
+      "mean": 9.220238095238095,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.013333333333333334,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.7,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 24,
+      "best": 121.9047619047619,
+      "mean": 10.077380952380953,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.013333333333333334,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.6,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 25,
+      "best": 121.9047619047619,
+      "mean": 9.763095238095238,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.016666666666666666,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.5,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 26,
+      "best": 121.9047619047619,
+      "mean": 10.410714285714286,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.013333333333333334,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.3,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 27,
+      "best": 121.9047619047619,
+      "mean": 9.877380952380953,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.013333333333333334,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.5,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 28,
+      "best": 121.9047619047619,
+      "mean": 9.848809523809523,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.013333333333333334,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.4,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 29,
+      "best": 121.9047619047619,
+      "mean": 9.507142857142858,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.016666666666666666,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.1,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    },
+    {
+      "generation": 30,
+      "best": 121.9047619047619,
+      "mean": 11.85952380952381,
+      "champion_id": 1024,
+      "champion_success_rate": 1,
+      "population_success_rate": 0.02666666666666667,
+      "species": 1,
+      "evaluations": 300,
+      "validation_success_rate": 0.4,
+      "validation_streak": 0,
+      "mastery_achieved": false
+    }
+  ],
+  "top5_generation_30": [
+    {
+      "rank": 1,
+      "id": 1024,
+      "fitness": 121.9047619047619,
+      "success_rate": 1
+    },
+    {
+      "rank": 2,
+      "id": 2930,
+      "fitness": 87.26190476190476,
+      "success_rate": 0.6666666666666666
+    },
+    {
+      "rank": 3,
+      "id": 2917,
+      "fitness": 87.14285714285714,
+      "success_rate": 0.6666666666666666
+    },
+    {
+      "rank": 4,
+      "id": 727,
+      "fitness": 49.64285714285714,
+      "success_rate": 0.3333333333333333
+    },
+    {
+      "rank": 5,
+      "id": 2847,
+      "fitness": 16.19047619047619,
+      "success_rate": 0
+    }
+  ],
+  "champion_energy_generation_30": [
+    {
+      "trial": 1,
+      "won": true,
+      "reason": "all_cheese",
+      "states": [
+        {
+          "steps": 0,
+          "energy": 100.0,
+          "action": null,
+          "won": false,
+          "collisions": 0
+        },
+        {
+          "steps": 1,
+          "energy": 99.0,
+          "action": "down",
+          "won": false,
+          "collisions": 0
+        },
+        {
+          "steps": 2,
+          "energy": 98.0,
+          "action": "up",
+          "won": false,
+          "collisions": 0
+        },
+        {
+          "steps": 3,
+          "energy": 97.0,
+          "action": "up",
+          "won": false,
+          "collisions": 1
+        },
+        {
+          "steps": 4,
+          "energy": 96.0,
+          "action": "up",
+          "won": false,
+          "collisions": 2
+        },
+        {
+          "steps": 5,
+          "energy": 95.0,
+          "action": "down",
+          "won": false,
+          "collisions": 2
+        },
+        {
+          "steps": 6,
+          "energy": 94.0,
+          "action": "down",
+          "won": false,
+          "collisions": 2
+        },
+        {
+          "steps": 7,
+          "energy": 93.0,
+          "action": "right",
+          "won": false,
+          "collisions": 2
+        },
+        {
+          "steps": 8,
+          "energy": 92.0,
+          "action": "down",
+          "won": false,
+          "collisions": 3
+        },
+        {
+          "steps": 9,
+          "energy": 91.0,
+          "action": "down",
+          "won": false,
+          "collisions": 4
+        },
+        {
+          "steps": 10,
+          "energy": 91.0,
+          "action": "up",
+          "won": false,
+          "collisions": 5
+        },
+        {
+          "steps": 11,
+          "energy": 90.0,
+          "action": "up",
+          "won": false,
+          "collisions": 6
+        },
+        {
+          "steps": 12,
+          "energy": 89.0,
+          "action": "up",
+          "won": false,
+          "collisions": 7
+        },
+        {
+          "steps": 13,
+          "energy": 88.0,
+          "action": "up",
+          "won": false,
+          "collisions": 8
+        },
+        {
+          "steps": 14,
+          "energy": 87.0,
+          "action": "up",
+          "won": false,
+          "collisions": 9
+        },
+        {
+          "steps": 15,
+          "energy": 86.0,
+          "action": "down",
+          "won": false,
+          "collisions": 10
+        },
+        {
+          "steps": 16,
+          "energy": 85.0,
+          "action": "down",
+          "won": false,
+          "collisions": 11
+        },
+        {
+          "steps": 17,
+          "energy": 84.0,
+          "action": "up",
+          "won": false,
+          "collisions": 12
+        },
+        {
+          "steps": 18,
+          "energy": 83.0,
+          "action": "down",
+          "won": false,
+          "collisions": 13
+        },
+        {
+          "steps": 19,
+          "energy": 82.0,
+          "action": "down",
+          "won": false,
+          "collisions": 14
+        },
+        {
+          "steps": 20,
+          "energy": 82.0,
+          "action": "up",
+          "won": false,
+          "collisions": 15
+        },
+        {
+          "steps": 21,
+          "energy": 81.0,
+          "action": "down",
+          "won": false,
+          "collisions": 16
+        },
+        {
+          "steps": 22,
+          "energy": 80.0,
+          "action": "down",
+          "won": false,
+          "collisions": 17
+        },
+        {
+          "steps": 23,
+          "energy": 79.0,
+          "action": "up",
+          "won": false,
+          "collisions": 18
+        },
+        {
+          "steps": 24,
+          "energy": 78.0,
+          "action": "up",
+          "won": false,
+          "collisions": 19
+        },
+        {
+          "steps": 25,
+          "energy": 77.0,
+          "action": "right",
+          "won": false,
+          "collisions": 19
+        },
+        {
+          "steps": 26,
+          "energy": 76.0,
+          "action": "down",
+          "won": false,
+          "collisions": 20
+        },
+        {
+          "steps": 27,
+          "energy": 75.0,
+          "action": "up",
+          "won": false,
+          "collisions": 20
+        },
+        {
+          "steps": 28,
+          "energy": 100.0,
+          "action": "up",
+          "won": true,
+          "collisions": 20
+        }
+      ]
+    },
+    {
+      "trial": 2,
+      "won": true,
+      "reason": "all_cheese",
+      "states": [
+        {
+          "steps": 0,
+          "energy": 100.0,
+          "action": null,
+          "won": false,
+          "collisions": 0
+        },
+        {
+          "steps": 1,
+          "energy": 99.0,
+          "action": "up",
+          "won": false,
+          "collisions": 1
+        },
+        {
+          "steps": 2,
+          "energy": 98.0,
+          "action": "up",
+          "won": false,
+          "collisions": 2
+        },
+        {
+          "steps": 3,
+          "energy": 97.0,
+          "action": "up",
+          "won": false,
+          "collisions": 3
+        },
+        {
+          "steps": 4,
+          "energy": 96.0,
+          "action": "down",
+          "won": false,
+          "collisions": 3
+        },
+        {
+          "steps": 5,
+          "energy": 95.0,
+          "action": "down",
+          "won": false,
+          "collisions": 3
+        },
+        {
+          "steps": 6,
+          "energy": 94.0,
+          "action": "down",
+          "won": false,
+          "collisions": 4
+        },
+        {
+          "steps": 7,
+          "energy": 93.0,
+          "action": "up",
+          "won": false,
+          "collisions": 4
+        },
+        {
+          "steps": 8,
+          "energy": 92.0,
+          "action": "down",
+          "won": false,
+          "collisions": 4
+        },
+        {
+          "steps": 9,
+          "energy": 91.0,
+          "action": "right",
+          "won": false,
+          "collisions": 4
+        },
+        {
+          "steps": 10,
+          "energy": 91.0,
+          "action": "down",
+          "won": false,
+          "collisions": 5
+        },
+        {
+          "steps": 11,
+          "energy": 90.0,
+          "action": "down",
+          "won": false,
+          "collisions": 6
+        },
+        {
+          "steps": 12,
+          "energy": 89.0,
+          "action": "up",
+          "won": false,
+          "collisions": 7
+        },
+        {
+          "steps": 13,
+          "energy": 88.0,
+          "action": "up",
+          "won": false,
+          "collisions": 8
+        },
+        {
+          "steps": 14,
+          "energy": 87.0,
+          "action": "up",
+          "won": false,
+          "collisions": 9
+        },
+        {
+          "steps": 15,
+          "energy": 86.0,
+          "action": "down",
+          "won": false,
+          "collisions": 10
+        },
+        {
+          "steps": 16,
+          "energy": 85.0,
+          "action": "down",
+          "won": false,
+          "collisions": 11
+        },
+        {
+          "steps": 17,
+          "energy": 84.0,
+          "action": "right",
+          "won": false,
+          "collisions": 11
+        },
+        {
+          "steps": 18,
+          "energy": 83.0,
+          "action": "down",
+          "won": false,
+          "collisions": 12
+        },
+        {
+          "steps": 19,
+          "energy": 82.0,
+          "action": "down",
+          "won": false,
+          "collisions": 13
+        },
+        {
+          "steps": 20,
+          "energy": 82.0,
+          "action": "up",
+          "won": false,
+          "collisions": 13
+        },
+        {
+          "steps": 21,
+          "energy": 100.0,
+          "action": "up",
+          "won": true,
+          "collisions": 13
+        }
+      ]
+    },
+    {
+      "trial": 3,
+      "won": true,
+      "reason": "all_cheese",
+      "states": [
+        {
+          "steps": 0,
+          "energy": 100.0,
+          "action": null,
+          "won": false,
+          "collisions": 0
+        },
+        {
+          "steps": 1,
+          "energy": 99.0,
+          "action": "down",
+          "won": false,
+          "collisions": 0
+        },
+        {
+          "steps": 2,
+          "energy": 98.0,
+          "action": "down",
+          "won": false,
+          "collisions": 0
+        },
+        {
+          "steps": 3,
+          "energy": 97.0,
+          "action": "up",
+          "won": false,
+          "collisions": 0
+        },
+        {
+          "steps": 4,
+          "energy": 96.0,
+          "action": "up",
+          "won": false,
+          "collisions": 0
+        },
+        {
+          "steps": 5,
+          "energy": 95.0,
+          "action": "up",
+          "won": false,
+          "collisions": 1
+        },
+        {
+          "steps": 6,
+          "energy": 94.0,
+          "action": "up",
+          "won": false,
+          "collisions": 2
+        },
+        {
+          "steps": 7,
+          "energy": 93.0,
+          "action": "down",
+          "won": false,
+          "collisions": 2
+        },
+        {
+          "steps": 8,
+          "energy": 92.0,
+          "action": "down",
+          "won": false,
+          "collisions": 2
+        },
+        {
+          "steps": 9,
+          "energy": 91.0,
+          "action": "down",
+          "won": false,
+          "collisions": 3
+        },
+        {
+          "steps": 10,
+          "energy": 91.0,
+          "action": "down",
+          "won": false,
+          "collisions": 4
+        },
+        {
+          "steps": 11,
+          "energy": 90.0,
+          "action": "down",
+          "won": false,
+          "collisions": 5
+        },
+        {
+          "steps": 12,
+          "energy": 89.0,
+          "action": "down",
+          "won": false,
+          "collisions": 6
+        },
+        {
+          "steps": 13,
+          "energy": 88.0,
+          "action": "down",
+          "won": false,
+          "collisions": 7
+        },
+        {
+          "steps": 14,
+          "energy": 87.0,
+          "action": "right",
+          "won": false,
+          "collisions": 7
+        },
+        {
+          "steps": 15,
+          "energy": 86.0,
+          "action": "down",
+          "won": false,
+          "collisions": 8
+        },
+        {
+          "steps": 16,
+          "energy": 85.0,
+          "action": "right",
+          "won": false,
+          "collisions": 8
+        },
+        {
+          "steps": 17,
+          "energy": 84.0,
+          "action": "up",
+          "won": false,
+          "collisions": 8
+        },
+        {
+          "steps": 18,
+          "energy": 83.0,
+          "action": "right",
+          "won": false,
+          "collisions": 9
+        },
+        {
+          "steps": 19,
+          "energy": 100.0,
+          "action": "up",
+          "won": true,
+          "collisions": 9
+        }
+      ]
+    }
+  ]
+}
