@@ -1,0 +1,58 @@
+{
+  "population_size": 100,
+  "generations": 30,
+  "trials_per_map": 3,
+  "seed": 42,
+  "environment": {
+    "mode": "fixed",
+    "fixed_map": "maps/treino_u_longo.txt",
+    "maps": [
+      "maps/treino_intro.txt",
+      "maps/treino_curvas.txt"
+    ],
+    "generated": {
+      "width": 11,
+      "height": 9,
+      "cheeses": 2,
+      "loops": 0.2
+    }
+  },
+  "policy": {
+    "action_selection": "probabilistic",
+    "temperature": 1.0
+  },
+  "termination": {
+    "mode": "step_limit",
+    "steps_per_walkable_cell": 4,
+    "stagnation_steps": 50
+  },
+  "fitness": {
+    "cheese": 100.0,
+    "exploration_max": 20.0,
+    "efficiency_max": 10.0
+  },
+  "evolution": {
+    "weight_mutate_rate": 0.8,
+    "weight_mutate_power": 0.5,
+    "bias_mutate_rate": 0.7,
+    "node_add_prob": 0.2,
+    "conn_add_prob": 0.3
+  },
+  "display": {
+    "steps_per_frame": 2,
+    "show_ids": false,
+    "replay_fps": 8,
+    "low_cost": false,
+    "low_cost_fps": 8,
+    "maximum_speed": false
+  },
+  "output_dir": "resultados",
+  "rules_file": "regras.json",
+  "saved_top_individuals": 5,
+  "mastery_check": {
+    "enabled": true,
+    "trials_per_map": 10,
+    "required_streak": 3,
+    "seed": 1000000
+  }
+}

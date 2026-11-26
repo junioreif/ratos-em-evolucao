@@ -1,0 +1,11 @@
+{
+  "action_seconds": 0.5,
+  "move_energy_cost": 1.0,
+  "regen_points": 1.0,
+  "regen_interval_seconds": 5.0,
+  "vision_range": 3,
+  "sniff_range_multiplier": 2,
+  "sniff_energy_cost": 20.0,
+  "sniff_duration_actions": 3,
+  "initial_direction": "up"
+}

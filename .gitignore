@@ -1,0 +1,14 @@
+# Execuções locais e arquivos históricos
+resultados/*
+!resultados/.gitkeep
+_arquivo_local/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv/
+.env
+.env.*
+*.tmp

@@ -1,0 +1,14 @@
+{
+  "title": "Ratos em evolução",
+  "map_file": "maps/primeiro.txt",
+  "width": 19,
+  "height": 13,
+  "cheeses": 4,
+  "seed": 42,
+  "loops": 0.12,
+  "step_seconds": 0.16,
+  "single_step": true,
+  "show_grid": false,
+  "countdown_seconds": 3,
+  "rules_file": "regras.json"
+}

@@ -1,0 +1,13 @@
+Built-in image_gen; imagens originais geradas para o jogo.
+
+mouse_walk.png
+Use case: stylized-concept. Game animation sprite sheet, transparent background. EXACT 4 columns by 1 row equally spaced cells. Four sequential walking cycle frames of SAME realistic small grey-brown mouse, anatomically natural quadruped, pink ears and thin tail, viewed directly overhead, head pointing UP in ALL frames. Realistic fur painted 3D game asset, soft light. Each entire mouse including tail fits within its own square cell with generous padding. Alternating paws and gently curved tail show walking. No text, no grid lines, no ground, no shadows outside mouse. Wide 4:1 sheet if possible, exact equal four cells.
+
+mouse_win.png
+Use case: stylized-concept. Transparent game sprite sheet EXACT 4 columns 1 row, equal square cells. Four animation frames of same realistic grey-brown mouse with pink ears, standing upright on hind paws celebrating, front three-quarter view, happy natural animal face, holding a golden Swiss cheese wedge. Frame1 holds cheese chest high, frame2 raises it, frame3 raised overhead happy stretch, frame4 returns chest level. Realistic fur 3D game asset. Entire animal and tail inside each cell with large padding. No text no grid no background.
+
+wall.png
+Use case: stylized-concept. Square seamless top-down game wall tile, full bleed opaque. Weathered warm grey stone blocks, subtle moss in mortar, realistic tactile stone texture with restrained contrast. Orthographic directly overhead. No perspective sides, no text, no objects, no background border. Texture suitable for repeated labyrinth wall grid cells.
+
+cheese.png
+Use case: stylized-concept. Single appetizing golden Swiss cheese wedge, holes and natural cheese texture, realistic 3D game collectible asset, overhead slightly angled view, centered with generous empty margin. Transparent background, no text, no floor, no props. Clearly readable silhouette.
