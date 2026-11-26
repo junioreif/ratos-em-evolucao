@@ -10,6 +10,19 @@ A configuração padrão tem 100 ratos, 30 gerações, três tentativas por mapa
 
 Use os botões para pausar, avançar uma ação, selecionar ratos, abrir gráficos e entrar ou sair do replay. A barra controla a velocidade. **Baixo custo** troca imagens por formas simples e reduz a frequência de desenho. A visão do professor mostra o ambiente para explicar o experimento; não fornece informações extras à rede.
 
+## Ler o painel de treinamento
+
+![Treinamento no U longo com controles e informações do rato selecionado](https://raw.githubusercontent.com/junioreif/ratos-em-evolucao/main/docs/images/treinamento-u-longo.png)
+
+*Captura de demonstração da população inicial, após três decisões por indivíduo. Não representa convergência.*
+
+1. **À esquerda:** mapa e indivíduos; o círculo marca o rato selecionado.
+2. **No alto à direita:** pausar, avançar uma ação, replay e gráficos. Replay fica disponível depois que há campeão salvo.
+3. **No centro:** modo de visualização, seleção de rato e barra de velocidade.
+4. **Abaixo:** energia, ações, colisões, pontos e queijos restantes do indivíduo selecionado. As probabilidades correspondem à última decisão.
+
+A visão do professor é uma ferramenta de apresentação; ela não altera os sensores dos ratos.
+
 ## Execução sem janela
 
 ```bash

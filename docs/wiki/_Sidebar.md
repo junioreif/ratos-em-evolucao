@@ -8,8 +8,5 @@
 - [[Resultados e avaliação|Resultados]]
 - [[Inspeção da rede neural|Rede-neural]]
 - [[Parâmetros|Parametros]]
-- [[Roteiro dos alunos — 3 horas|Roteiro-dos-alunos]]
-- [[Decisões do projeto|Decisoes]]
 - [[Problemas frequentes|Problemas-frequentes]]
 - [[Referências|Referencias]]
-- [[Manutenção|Manutencao]]

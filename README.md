@@ -2,7 +2,7 @@
 
 Jogo em Python/Pygame e treinamento de agentes com NEAT para um workshop de Física de três horas. Alunos constroem mapas, jogam, observam redes evoluindo e analisam resultados.
 
-**[Abrir a Wiki didática](https://github.com/junioreif/ratos-em-evolucao/wiki)** · [Instalação sem sudo](docs/wiki/Instalacao.md) · [Roteiro dos alunos](docs/wiki/Roteiro-dos-alunos.md) · [Parâmetros](docs/wiki/Parametros.md)
+**[Abrir a Wiki didática](https://github.com/junioreif/ratos-em-evolucao/wiki)** · [Instalação sem sudo](docs/wiki/Instalacao.md) · [Parâmetros](docs/wiki/Parametros.md)
 
 ## Começar
 

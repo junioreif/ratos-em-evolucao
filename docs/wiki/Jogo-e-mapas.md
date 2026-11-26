@@ -23,6 +23,16 @@ O relógio simulado avança 0,5 segundo por ação aceita; a cada cinco segundos
 
 A visão forma um cone de casas à frente, com alcance padrão 3, bloqueado por paredes. A fungada custa 20 e exige energia estritamente maior que 20. Ela amplia o alcance para 6 por três ações seguintes. A visão do terreno continua bloqueada por paredes; o cheiro pode identificar queijo atrás delas no cone ampliado. A lembrança de queijo é temporária e não equivale a uma memória neural aprendida.
 
+## Antes e depois de uma fungada
+
+![Rato com visão limitada, energia 100 e queijo escondido](https://raw.githubusercontent.com/junioreif/ratos-em-evolucao/main/docs/images/jogo-visao-limitada.png)
+
+*Antes: energia 100, nenhuma ação realizada. O rato vê apenas as casas à frente que não estão bloqueadas por paredes. O restante permanece escuro; neste exemplo o queijo ainda não é percebido.*
+
+![Depois da fungada, energia 80 e queijo indicado em uma região escura](https://raw.githubusercontent.com/junioreif/ratos-em-evolucao/main/docs/images/jogo-fungada.png)
+
+*Depois de uma fungada, sem mudar de posição: a energia caiu de 100 para 80, o relógio avançou 0,5 segundo e o efeito dura três ações seguintes. O queijo aparece pelo cheiro, marcado por um contorno, embora o terreno atrás da parede continue oculto. As duas imagens usam o mesmo mapa didático.*
+
 ## Mapas de texto
 
 `#` é parede; `.` ou espaço é chão; `R` é o início; `Q` é queijo. As linhas precisam ter o mesmo comprimento, exatamente um R e ao menos um Q. Todo queijo deve ter caminho acessível.
